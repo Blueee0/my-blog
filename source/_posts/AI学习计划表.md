@@ -40,7 +40,7 @@ tags: todolist
   - Codex：[源码](https://github.com/openai/codex)、[解读一](https://mp.weixin.qq.com/s/fbKi7IrAvmv49IfJbI9w7Q)、[解读二](https://blog.csdn.net/aidoudoulong/article/details/163941019)
   - DeepSeek Harness：[代码](https://github.com/deepseek-ai/deepseek-harness)、[桌面版与 CLI](https://mp.weixin.qq.com/s/uIFETPQyOY59gt7dNGKgHQ)、[插件解读](https://mp.weixin.qq.com/s/r4C-RR1CthFooA7iZl6hzg)
 - Agent架构流
-  - SuperAgent：[DeepSeek SuperAgent 介绍](https://mp.weixin.qq.com/s/LZxAxf0EO74YHQnZ2YOT9A)、[一文拆解DSH Super-agent双层架构：如何做到后台跑任务、前台继续接活](https://mp.weixin.qq.com/s/VMf36Wn27Iief5ydZkr3NQ)、[Agent 自动化系统](https://github.com/KKKKhazix/agent-autoloop)
+  - SuperAgent：[DeepSeek SuperAgent 介绍](https://mp.weixin.qq.com/s/LZxAxf0EO74YHQnZ2YOT9A)、[一文拆解DSH Super-agent双层架构：如何做到后台跑任务、前台继续接活](https://mp.weixin.qq.com/s/VMf36Wn27Iief5ydZkr3NQ)、[Agent 自动化系统](https://github.com/KKKKhazix/agent-autoloop)、[Agent越来越能干，我反而更忙了？Super Agent的注意力解法](https://mp.weixin.qq.com/s/hPHTOYmtF5c2dpwC9Cawew)
   -  harness²：[维护3.3万字符的长Prompt？让优化Agent迭代执行Agent](https://mp.weixin.qq.com/s/pMQFjkllDxcqSJhh_aZjZQ)
   - [登上GitHub Trending｜腾讯开源 LoopForge](https://mp.weixin.qq.com/s/-gagDmalGrKyTtA-1dc8BQ)
   - [中兴开源企业级Harness，内部2000人使用！](https://mp.weixin.qq.com/s/tzBFFAbN-VbrtczsBHSI5Q)
@@ -61,14 +61,3 @@ tags: todolist
   - SGLang：[zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang)
   - DeepSeek开源：[DeepInfer](https://github.com/deepseek-ai/DeepInfer/tree/main/)
   - 蚂蚁开源Humming：[Humming 介绍](https://aihot.news/items/afv7us0zbvzo789rghqkfhq5q)、[Humming 项目](https://github.com/vllm-project/humming)
-
-## 初步学习规划
-
-| 时间      | 学习内容                                                     |
-| --------- | ------------------------------------------------------------ |
-| 第 1 天   | **大模型基础**：build-nanogpt、配套视频、LLaMA-Factory SFT   |
-| 第 2–3 周 | **强化学习与 Agentic RL**：verl、AReaL、Reward Hacker、Agent Lightning、Alibaba ROLL、Hands-on Modern RL、Agentic RL Survey、Awesome-RL-for-LRMs |
-| 第 4–5 周 | **Agent 基础、Harness 与 MCP**：Agent Learning Hub、Deep Agents、Learn Harness Engineering、Harness 综述、MCP 教程 |
-| 第 6 周   | **Agent 项目与源码**：OpenClaw、Hermes、Claude Code、Codex、DeepSeek Harness、LoopForge、SuperAgent、agent-autoloop |
-| 第 7 周   | **最新 LLM 应用**：Jev、Decisions API、MiniCPM-OCR、RSI、RSIHub、腾讯 RSR、Agentic RAG、Mistral Agentic Search |
-| 第 8 周   | **AI Infra**：zero-to-sglang、DeepInfer、Humming             |
