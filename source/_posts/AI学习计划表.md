@@ -61,3 +61,11 @@ tags: todolist
   - SGLang：[zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang)
   - DeepSeek开源：[DeepInfer](https://github.com/deepseek-ai/DeepInfer/tree/main/)
   - 蚂蚁开源Humming：[Humming 介绍](https://aihot.news/items/afv7us0zbvzo789rghqkfhq5q)、[Humming 项目](https://github.com/vllm-project/humming)
+
+## 月度学习规划
+
+- [ ] Week1：从零搭建 GPT-2、SFT 实战、AgenticRL训练论文、verl、AReal框架理解
+- [ ] Week2：基于Langchain构造生产级Agent、学习现成Harness框架（OpenClaw、Hermes）
+- [ ] Week3：学习现成Harness框架（Codex、ClaudeCode、DSH）
+- [ ] Week4：学习Agent架构流（SuperAgent、harness²）
+- [ ] Week5：学习jev、RSI自进化论文
