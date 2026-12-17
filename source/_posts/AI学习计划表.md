@@ -16,8 +16,9 @@ tags: todolist
   - AREAL解读：[AReaL源码阅读：一个大规模全异步强化学习系统](https://mp.weixin.qq.com/s/HwSmk0quiBgbnxoihfuUrw)
   - Reward Hacker现象：[Training a Misaligned Reward Seeker](https://alignment.anthropic.com/2026/reward-seeker/)
   - [Agent Lightning](https://github.com/microsoft/agent-lightning)、[Alibaba ROLL](https://github.com/alibaba/ROLL)、[verl](https://github.com/verl-project/verl)。学习 Agent 与训练系统解耦、rollout/trainer、多轮工具调用、异步与分布式训练。
+  - GCode：[微信业务是如何训练大模型的？一文读懂 GCore 训练框架](https://mp.weixin.qq.com/s/yCVNHR3xGVq0Va39ncuTWw)
   - 强化学习基础知识：[强化学习导论 | Hands-on Modern RL](https://walkinglabs.github.io/hands-on-modern-rl/preface/introduction)
-
+  
 - Agentic RL 全景：
   - 综述：[The Landscape of Agentic Reinforcement Learning for LLMs](https://arxiv.org/abs/2509.08827)、
   - RL 4 推理模型-算法概览：[Awesome-RL-for-LRMs](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs)
@@ -38,9 +39,9 @@ tags: todolist
   - Hermes：[Hermes Agent 介绍](https://mp.weixin.qq.com/s/vUKXk0Maj6TvuD6BPLY2bQ)
   - Claude Code：[learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)、[源码学习仓库](https://github.com/openedclaude/claude-reviews-claude?tab=readme-ov-file)、[源码解读](https://mp.weixin.qq.com/s/LbvqZLhvtah31O3aVFGXcg)、[简易实现](https://github.com/Windy3f3f3f3f/claude-code-from-scratch)
   - Codex：[源码](https://github.com/openai/codex)、[解读一](https://mp.weixin.qq.com/s/fbKi7IrAvmv49IfJbI9w7Q)、[解读二](https://blog.csdn.net/aidoudoulong/article/details/163941019)
-  - DeepSeek Harness：[代码](https://github.com/deepseek-ai/deepseek-harness)、[桌面版与 CLI](https://mp.weixin.qq.com/s/uIFETPQyOY59gt7dNGKgHQ)、[插件解读](https://mp.weixin.qq.com/s/r4C-RR1CthFooA7iZl6hzg)
+  - DeepSeek Harness：[代码](https://github.com/deepseek-ai/deepseek-harness)、[桌面版与 CLI](https://mp.weixin.qq.com/s/uIFETPQyOY59gt7dNGKgHQ)、[插件解读](https://mp.weixin.qq.com/s/r4C-RR1CthFooA7iZl6hzg)、[拆解DeepSeek Harness：给Agent发一条消息后，到底发生了什么？](https://mp.weixin.qq.com/s/uccMNc6_I3JRCNsUdRzECA)
 - Agent架构流
-  - SuperAgent：[DeepSeek SuperAgent 介绍](https://mp.weixin.qq.com/s/LZxAxf0EO74YHQnZ2YOT9A)、[一文拆解DSH Super-agent双层架构：如何做到后台跑任务、前台继续接活](https://mp.weixin.qq.com/s/VMf36Wn27Iief5ydZkr3NQ)、[Agent 自动化系统](https://github.com/KKKKhazix/agent-autoloop)、[Agent越来越能干，我反而更忙了？Super Agent的注意力解法](https://mp.weixin.qq.com/s/hPHTOYmtF5c2dpwC9Cawew)
+  - SuperAgent：[DeepSeek SuperAgent 介绍](https://mp.weixin.qq.com/s/LZxAxf0EO74YHQnZ2YOT9A)、[一文拆解DSH Super-agent双层架构：如何做到后台跑任务、前台继续接活](https://mp.weixin.qq.com/s/VMf36Wn27Iief5ydZkr3NQ)、[Agent 自动化系统](https://github.com/KKKKhazix/agent-autoloop)、[Agent越来越能干，我反而更忙了？Super Agent的注意力解法](https://mp.weixin.qq.com/s/hPHTOYmtF5c2dpwC9Cawew) 、 [Super Agent到底「超级」在哪？一文拆解核心能力与架构](https://mp.weixin.qq.com/s/IWC3DLw-g7UGRErPFYb3IA)
   -  harness²：[维护3.3万字符的长Prompt？让优化Agent迭代执行Agent](https://mp.weixin.qq.com/s/pMQFjkllDxcqSJhh_aZjZQ)
   - [登上GitHub Trending｜腾讯开源 LoopForge](https://mp.weixin.qq.com/s/-gagDmalGrKyTtA-1dc8BQ)
   - [中兴开源企业级Harness，内部2000人使用！](https://mp.weixin.qq.com/s/tzBFFAbN-VbrtczsBHSI5Q)
@@ -51,6 +52,7 @@ tags: todolist
   - 解读主线：[jev-cookbook](https://github.com/datawhalechina/jev-cookbook)
   - OpenAI 正式发布 Decisions API：[GPT-Decision API](https://aihot.news/items/xffhf8h0e0r145getmi9k1zgs)
   - Jev版OCR模型：[MiniCPM-OCR 发布介绍](https://mp.weixin.qq.com/s/khZfzPQjmCd1YQB7egy9gA)
+  - 相关解读：https://mp.weixin.qq.com/s/A0peL4N0pDDT_9MTq8hsKg
 - RSI自进化：
   - RSI综述：[这是一篇把"RSI"讲明白的科普级综述！](https://mp.weixin.qq.com/s/rlfTKyWhALsNONhAwGih1A)
   - [RSIHub](https://github.com/simple-agent-lab/RSIHub)、[腾讯RSR论文](https://arxiv.org/pdf/2610.02826v1)
